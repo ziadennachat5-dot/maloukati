@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Infinity Story — Malak</title>
+  <meta name="description" content="A magical, romantic journey dedicated to Malak — our infinity story told through memories, love, and timeless moments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient Canvas Background -->
+  <canvas id="ambient-canvas"></canvas>
+
+  <!-- Floating Petals Container -->
+  <div id="petals-container" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav id="main-nav">
+    <div class="nav-inner">
+      <div class="nav-logo">✦ Malak ✦</div>
+      <ul class="nav-links">
+        <li><a href="#beginning">Our Beginning</a></li>
+        <li><a href="#memories">Memories</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#love">Love</a></li>
+      </ul>
+      <div class="nav-heart">♡</div>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <main id="main-layout">
+
+    <!-- ══════════ LEFT SECTION ══════════ -->
+    <section id="left-section">
+
+      <!-- Hero: Infinity Symbol -->
+      <div class="hero-area" id="beginning">
+        <div class="infinity-wrapper">
+          <svg class="infinity-svg" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" aria-label="Glowing infinity symbol">
+            <defs>
+              <linearGradient id="inf-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color:#f9a8d4"/>
+                <stop offset="30%" style="stop-color:#e879f9"/>
+                <stop offset="60%" style="stop-color:#a78bfa"/>
+                <stop offset="100%" style="stop-color:#f9a8d4"/>
+              </linearGradient>
+              <filter id="glow-filter">
+                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                <feMerge>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+              <filter id="glow-strong">
+                <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+                <feMerge>
+                  <feMergeNode in="coloredBlur"/>
+                  <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+              </filter>
+            </defs>
+            <!-- Outer glow layer -->
+            <path d="M200,100 C200,60 240,20 280,20 C320,20 380,60 380,100 C380,140 320,180 280,180 C240,180 200,140 200,100 C200,60 160,20 120,20 C80,20 20,60 20,100 C20,140 80,180 120,180 C160,180 200,140 200,100 Z"
+              fill="none" stroke="url(#inf-grad)" stroke-width="18" filter="url(#glow-strong)" opacity="0.3" class="inf-outer"/>
+            <!-- Main path -->
+            <path d="M200,100 C200,60 240,20 280,20 C320,20 380,60 380,100 C380,140 320,180 280,180 C240,180 200,140 200,100 C200,60 160,20 120,20 C80,20 20,60 20,100 C20,140 80,180 120,180 C160,180 200,140 200,100 Z"
+              fill="none" stroke="url(#inf-grad)" stroke-width="4" filter="url(#glow-filter)" stroke-linecap="round" class="inf-main"/>
+            <!-- Animated traveling dot -->
+            <circle r="5" fill="#f9a8d4" filter="url(#glow-filter)" class="travel-dot">
+              <animateMotion dur="4s" repeatCount="indefinite" keyTimes="0;1" calcMode="linear">
+                <mpath href="#inf-path-hidden"/>
+              </animateMotion>
+            </circle>
+            <path id="inf-path-hidden" d="M200,100 C200,60 240,20 280,20 C320,20 380,60 380,100 C380,140 320,180 280,180 C240,180 200,140 200,100 C200,60 160,20 120,20 C80,20 20,60 20,100 C20,140 80,180 120,180 C160,180 200,140 200,100 Z" fill="none" stroke="none"/>
+            <!-- Floral accents on infinity -->
+            <circle cx="120" cy="100" r="7" fill="#f9a8d4" opacity="0.7" filter="url(#glow-filter)"/>
+            <circle cx="280" cy="100" r="7" fill="#e879f9" opacity="0.7" filter="url(#glow-filter)"/>
+            <circle cx="200" cy="100" r="5" fill="#ffffff" opacity="0.9" filter="url(#glow-filter)"/>
+          </svg>
+          <!-- Stardust particles around infinity -->
+          <div class="stardust" aria-hidden="true">
+            <span class="star s1">✦</span>
+            <span class="star s2">✧</span>
+            <span class="star s3">✦</span>
+            <span class="star s4">✧</span>
+            <span class="star s5">✦</span>
+            <span class="star s6">✧</span>
+            <span class="star s7">✦</span>
+            <span class="star s8">✧</span>
+          </div>
+        </div>
+
+        <div class="hero-text">
+          <p class="hero-subtitle">dedicated with all my heart</p>
+          <h1 class="hero-title">OUR INFINITY<br/><em>STORY</em></h1>
+          <p class="hero-tagline">Because some love stories are written in the stars,<br/>woven from forever — and you are mine.</p>
+
+          <div class="number-badge">
+            <span class="number-glow">224</span>
+            <span class="number-meaning">Tomorrow &nbsp;·&nbsp; Together &nbsp;·&nbsp; Forever</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Photo Gallery Grid -->
+      <section class="gallery-section" id="gallery">
+        <div class="gallery-header">
+          <span class="gallery-label">✦ moments frozen in time ✦</span>
+          <h2 class="gallery-title">Her Light</h2>
+        </div>
+
+        <div class="photo-grid" id="memories">
+          <!-- Photo Card 1 -->
+          <div class="photo-card" tabindex="0">
+            <div class="floral-accent top-left" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15" cy="15" r="6" fill="#f9a8d4" opacity="0.6"/>
+                <circle cx="28" cy="10" r="4" fill="#e879f9" opacity="0.5"/>
+                <circle cx="10" cy="28" r="4" fill="#fbbf24" opacity="0.4"/>
+                <line x1="15" y1="15" x2="28" y2="10" stroke="#f9a8d4" stroke-width="1" opacity="0.4"/>
+                <line x1="15" y1="15" x2="10" y2="28" stroke="#f9a8d4" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="photo-frame">
+              <img src="malak1.jpg" alt="Malak" class="photo-img" />
+              <div class="photo-overlay">
+                <span class="overlay-heart">♡</span>
+              </div>
+            </div>
+            <div class="photo-caption">MY MALAK</div>
+          </div>
+
+          <!-- Photo Card 2 -->
+          <div class="photo-card" tabindex="0">
+            <div class="floral-accent top-left" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15" cy="15" r="6" fill="#a78bfa" opacity="0.6"/>
+                <circle cx="28" cy="10" r="4" fill="#f9a8d4" opacity="0.5"/>
+                <circle cx="10" cy="28" r="4" fill="#a78bfa" opacity="0.4"/>
+                <line x1="15" y1="15" x2="28" y2="10" stroke="#a78bfa" stroke-width="1" opacity="0.4"/>
+                <line x1="15" y1="15" x2="10" y2="28" stroke="#a78bfa" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="photo-frame">
+              <img src="malak2.jpg" alt="Malak" class="photo-img" />
+              <div class="photo-overlay">
+                <span class="overlay-heart">♡</span>
+              </div>
+            </div>
+            <div class="photo-caption">MY MALAK</div>
+          </div>
+
+          <!-- Photo Card 3 -->
+          <div class="photo-card" tabindex="0">
+            <div class="floral-accent top-left" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15" cy="15" r="6" fill="#fbbf24" opacity="0.5"/>
+                <circle cx="28" cy="10" r="4" fill="#f9a8d4" opacity="0.5"/>
+                <circle cx="10" cy="28" r="4" fill="#e879f9" opacity="0.4"/>
+                <line x1="15" y1="15" x2="28" y2="10" stroke="#fbbf24" stroke-width="1" opacity="0.4"/>
+                <line x1="15" y1="15" x2="10" y2="28" stroke="#fbbf24" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="photo-frame">
+              <img src="malak3.jpg" alt="Malak" class="photo-img" />
+              <div class="photo-overlay">
+                <span class="overlay-heart">♡</span>
+              </div>
+            </div>
+            <div class="photo-caption">MY MALAK</div>
+          </div>
+
+          <!-- Photo Card 4 -->
+          <div class="photo-card" tabindex="0">
+            <div class="floral-accent top-left" aria-hidden="true">
+              <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="15" cy="15" r="6" fill="#e879f9" opacity="0.6"/>
+                <circle cx="28" cy="10" r="4" fill="#a78bfa" opacity="0.5"/>
+                <circle cx="10" cy="28" r="4" fill="#f9a8d4" opacity="0.4"/>
+                <line x1="15" y1="15" x2="28" y2="10" stroke="#e879f9" stroke-width="1" opacity="0.4"/>
+                <line x1="15" y1="15" x2="10" y2="28" stroke="#e879f9" stroke-width="1" opacity="0.4"/>
+              </svg>
+            </div>
+            <div class="photo-frame">
+              <img src="malak4.jpg" alt="Malak" class="photo-img" />
+              <div class="photo-overlay">
+                <span class="overlay-heart">♡</span>
+              </div>
+            </div>
+            <div class="photo-caption">MY MALAK</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Floral Footer -->
+      <footer class="floral-footer" id="love">
+        <div class="footer-flowers" aria-hidden="true">
+          <span class="footer-bloom b1">🌸</span>
+          <span class="footer-bloom b2">🌺</span>
+          <span class="footer-bloom b3">🌷</span>
+          <span class="footer-bloom b4">🌹</span>
+          <span class="footer-bloom b5">🌸</span>
+          <span class="footer-bloom b6">🌼</span>
+          <span class="footer-bloom b7">🌺</span>
+          <span class="footer-bloom b8">🌷</span>
+        </div>
+        <div class="footer-light-streaks" aria-hidden="true">
+          <span class="streak st1"></span>
+          <span class="streak st2"></span>
+          <span class="streak st3"></span>
+        </div>
+        <div class="footer-content">
+          <p class="footer-label">Her Love: Flowers</p>
+          <h3 class="footer-poem">
+            Like wildflowers in a field of stars,<br/>
+            <em>you bloom in every corner of my heart.</em>
+          </h3>
+          <div class="footer-divider">
+            <span>✦</span><span>✦</span><span>✦</span>
+          </div>
+          <p class="footer-signature">With every breath, forever yours — <strong>Ziad</strong></p>
+          <p class="footer-224">✦ 224 ✦</p>
+        </div>
+      </footer>
+
+    </section>
+    <!-- ══════════ END LEFT SECTION ══════════ -->
+
+    <!-- ══════════ RIGHT SECTION: Timeline ══════════ -->
+    <aside id="right-section">
+      <div class="timeline-glass-container">
+        <div class="timeline-header">
+          <div class="timeline-icon-top">∞</div>
+          <h2 class="timeline-heading">Our Story</h2>
+          <p class="timeline-subtitle">Three chapters of one eternal love</p>
+        </div>
+
+        <div class="timeline-track">
+
+          <!-- Chapter 1: First Talk -->
+          <div class="timeline-item" id="chapter-1">
+            <div class="timeline-connector">
+              <div class="connector-line top"></div>
+              <div class="connector-node">
+                <span class="node-icon">✿</span>
+              </div>
+              <div class="connector-line bottom"></div>
+            </div>
+            <div class="timeline-card" tabindex="0">
+              <div class="card-date-badge">21 / 10 / 25</div>
+              <h3 class="card-chapter">Chapter I</h3>
+              <h4 class="card-title">First Talk</h4>
+              <p class="card-body">
+                It started with a single message — ordinary words that carried an extraordinary weight.
+                The moment I saw your name appear, something shifted inside me, quietly and completely.
+                We talked like we'd known each other forever, like the universe had been saving this
+                conversation just for us. That night, I went to sleep with your words still echoing
+                in my chest — and I knew, somehow, this was the beginning of everything.
+              </p>
+              <div class="card-glow-accent"></div>
+            </div>
+          </div>
+
+          <!-- Chapter 2: The Break -->
+          <div class="timeline-item chapter-break" id="chapter-2">
+            <div class="timeline-connector">
+              <div class="connector-line top"></div>
+              <div class="connector-node break-node">
+                <span class="node-icon">◇</span>
+              </div>
+              <div class="connector-line bottom"></div>
+            </div>
+            <div class="timeline-card break-card" tabindex="0">
+              <div class="card-date-badge break-badge">20 / 02 / 26</div>
+              <h3 class="card-chapter">Chapter II</h3>
+              <h4 class="card-title">The Quiet Between</h4>
+              <p class="card-body">
+                Sometimes, love asks you to pause — not to end, but to breathe. Our story grew
+                still for a moment, like winter before the bloom. The silence was never empty;
+                it held everything we hadn't yet said. Two souls that had touched so deeply
+                don't simply drift apart — they wait. And in that quiet, we both grew into
+                the people we needed to be for each other. Some pauses are just love, resting.
+              </p>
+              <div class="card-glow-accent break-accent"></div>
+            </div>
+          </div>
+
+          <!-- Chapter 3: Reunited -->
+          <div class="timeline-item chapter-reunion" id="chapter-3">
+            <div class="timeline-connector">
+              <div class="connector-line top"></div>
+              <div class="connector-node reunion-node">
+                <span class="node-icon">❤</span>
+              </div>
+              <div class="connector-line bottom hidden"></div>
+            </div>
+            <div class="timeline-card reunion-card" tabindex="0">
+              <div class="card-date-badge reunion-badge">16 / 05 / 26</div>
+              <h3 class="card-chapter">Chapter III</h3>
+              <h4 class="card-title">Reunited</h4>
+              <p class="card-body">
+                And then — you came back. Like spring returning after a long, patient winter.
+                The world felt different this time; brighter, warmer, more alive. We didn't just
+                pick up where we left off — we started something more beautiful, more honest,
+                more real. You smiled, and I remembered every reason why I fell in love with you
+                in the first place. This is our fresh start, our second bloom — and this time,
+                Malak, I'm holding on forever.
+              </p>
+              <div class="card-glow-accent reunion-accent"></div>
+              <div class="card-hearts-decoration" aria-hidden="true">
+                <span>♡</span><span>♡</span><span>♡</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="timeline-footer-text">
+          <span>∞ To be continued, always ∞</span>
+        </div>
+      </div>
+    </aside>
+    <!-- ══════════ END RIGHT SECTION ══════════ -->
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
